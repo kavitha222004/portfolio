@@ -36,7 +36,7 @@ Python, DevOps and automation.
 | Formspree | Contact form integration |
 | Git | Version control |
 | GitHub | Source code management |
-| GitHub Pages | Planned website hosting |
+| GitHub Pages | Website hosting |
 
 ## Projects Showcased
 
