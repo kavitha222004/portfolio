@@ -68,8 +68,7 @@ portfolio/
 
 ## Live Website
 
-Coming soon.
-
+[Visit My Portfolio](https://kavitha222004.github.io/portfolio/)
 ## Future Enhancements
 
 - Improve project descriptions
